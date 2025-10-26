@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Real-time Search — Profile Cards (Dark)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Profile Cards</h1>
+      <p class="sub">Real-time search filter — dark mode • beginner friendly</p>
+    </header>
+
+    <div class="controls">
+      <label for="search" class="sr-only">Search users</label>
+      <input id="search" class="inp" placeholder="Type a name (e.g. Alex)" autocomplete="off" />
+    </div>
+
+    <!-- cards container -->
+    <section id="cards" class="cards" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
